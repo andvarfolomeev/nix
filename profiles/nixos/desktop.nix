@@ -1,0 +1,35 @@
+{
+  imports = [
+    ../../modules/common/stylix.nix
+  ]
+  ++ builtins.map (f: ../../modules/nixos/${f}) [
+    "base/i18n.nix"
+    "base/kernel.nix"
+    "base/keyboard.nix"
+    "base/networking.nix"
+    "base/shell.nix"
+    "base/ssh.nix"
+    "base/time.nix"
+    "boot/lanzaboote.nix"
+    "desktop-environments/plasma6.nix"
+    "desktop-environments/style.nix"
+    "gaming/gamemode.nix"
+    "gaming/gamescope.nix"
+    "gaming/jovian.nix"
+    "gaming/misc.nix"
+    "gaming/steam.nix"
+    "jetbrains/idea.nix"
+    "local-models/ollama.nix"
+    "local-models/whisper.nix"
+    "network/amnezia.nix"
+    "network/knock-knock.nix"
+    "network/lan-power.nix"
+    "network/wireguard.nix"
+    "self-contained-apps/appimage.nix"
+    "self-contained-apps/flatpak.nix"
+    "self-hosted/media.nix"
+    "self-hosted/nginx.nix"
+    "self-hosted/syncthing.nix"
+    "virtualisation/docker.nix"
+  ];
+}

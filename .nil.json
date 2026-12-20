@@ -1,0 +1,7 @@
+{
+  "nix": {
+    "flake": {
+      "autoEvalInputs": true
+    }
+  }
+}
