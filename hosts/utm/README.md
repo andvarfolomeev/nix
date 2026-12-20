@@ -77,7 +77,7 @@ VM можно собрать из своего флейка, не копируя
 ```nix
 {
   inputs = {
-    dot-nix.url = "github:andvarfolomeev/dot-nix";
+    dot-nix.url = "github:andvarfolomeev/nix";
     # свой nixpkgs = тот же, что у VM: одна ревизия, одна копия в store
     nixpkgs.follows = "dot-nix/nixpkgs";
   };

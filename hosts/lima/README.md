@@ -69,7 +69,7 @@ limactl start lima
 # ~/vm-flake/flake.nix (внутри VM)
 {
   inputs = {
-    dot-nix.url = "github:andvarfolomeev/dot-nix";
+    dot-nix.url = "github:andvarfolomeev/nix";
     # тот же nixpkgs, что у VM: одна ревизия, одна копия в store
     nixpkgs.follows = "dot-nix/nixpkgs";
   };
