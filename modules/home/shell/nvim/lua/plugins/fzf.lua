@@ -1,3 +1,5 @@
+local actions = require('fzf-lua.actions')
+
 require('fzf-lua').setup({
   winopts = {
     height = 1,
@@ -23,13 +25,21 @@ require('fzf-lua').setup({
     },
   },
   files = { hidden = false },
+  git = {
+    status = {
+      actions = {
+        ['ctrl-h'] = { fn = actions.git_stage, reload = true },
+        ['ctrl-l'] = { fn = actions.git_unstage, reload = true },
+      },
+    },
+  },
   grep = {
     rg_opts = "--glob='!.*' --column --line-number --no-heading --color=always --smart-case "
       .. '--max-columns=4096 -e',
   },
   buffers = {
     actions = {
-      ['ctrl-x'] = { fn = require('fzf-lua.actions').buf_del, reload = true },
+      ['ctrl-x'] = { fn = actions.buf_del, reload = true },
     },
   },
 })
