@@ -20,22 +20,22 @@
 }:
 
 let
-  version = "271.3588.0";
+  version = "271.4960.0";
   baseUrl = "https://download.jetbrains.com/language-server/kotlin-server/${version}";
 
   # bundles its own JetBrains Runtime
   sources = {
     aarch64-darwin = {
       url = "${baseUrl}/kotlin-server-${version}-aarch64.sit";
-      sha256 = "db72f02b4a70936133d66ffbe7540bbed1da3740ab4822dc6684edd04e51b296";
+      sha256 = "075d383fb5401de7c57e71599ea141b83e242f1cf73280676bf742ced5169c7e";
     };
     x86_64-linux = {
       url = "${baseUrl}/kotlin-server-${version}.tar.gz";
-      sha256 = "0232cf959ff59e138c7ce2e8665018ca4622cad1088d63aa727e5b4f6ce73717";
+      sha256 = "97f7b150f2e5fa99ef6839f9aa6c1d2a66a9abcce04b1a6d5ba1379f9ee5ebaf";
     };
     aarch64-linux = {
       url = "${baseUrl}/kotlin-server-${version}-aarch64.tar.gz";
-      sha256 = "a31835754904fb6286a974bb415edbde971a19fb81646fd431601f57cf33ff52";
+      sha256 = "d65821b18221e2bcdcc6a482d0567ac178c3e3047d3491f2fead9fc23e55bb56";
     };
   };
 
