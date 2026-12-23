@@ -16,6 +16,8 @@
       conform-nvim
       nvim-lint
       fzf-lua
+      gitsigns-nvim
+      codediff-nvim
       oil-nvim
       nvim-tree-lua
       outline-nvim
